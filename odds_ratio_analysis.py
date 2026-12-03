@@ -3,8 +3,6 @@ from data_cleaning import work
 import matplotlib.pyplot as plt
 from scipy.stats import ttest_ind, mannwhitneyu, chi2_contingency
 from scipy.stats.contingency import odds_ratio
-import numpy as np
-import statsmodels.api as sm
 
 # first is to set the outcome to 1 or 0
 positive_node = work[work["lymph_status"] == 1]
